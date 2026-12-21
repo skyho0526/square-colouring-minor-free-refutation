@@ -1,0 +1,186 @@
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Built Challenge (2.3s)
+warning: Challenge.lean:42:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, F15150i6.op_R1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [18250/18310] Built F15150i6.Defs (2.4s)
+✔ [18252/18310] Built F15150i6.N_B0 (11s)
+✔ [18253/18310] Built F15150i6.N_B3 (11s)
+✔ [18254/18310] Built F15150i6.N_P1 (11s)
+✔ [18255/18310] Built F15150i6.N_A1 (12s)
+✔ [18256/18310] Built F15150i6.N_A3 (12s)
+⚠ [18257/18310] Built F15150i6.N_B2 (12s)
+warning: F15150i6/N_B2.lean:27:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [18263/18310] Built F15150i6.N_A2 (12s)
+warning: F15150i6/N_A2.lean:16:13: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: F15150i6/N_A2.lean:16:13: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18266/18310] Built F15150i6.N_B1 (13s)
+✔ [18268/18310] Built F15150i6.N_G2 (13s)
+⚠ [18270/18310] Built F15150i6.N_G1 (14s)
+warning: F15150i6/N_G1.lean:49:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [18272/18310] Built F15150i6.N_C1 (6.9s)
+⚠ [18274/18310] Built F15150i6.N_C4b (7.4s)
+warning: F15150i6/N_C4b.lean:43:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: F15150i6/N_C4b.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18276/18310] Built F15150i6.N_T1 (7.4s)
+warning: F15150i6/N_T1.lean:50:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [18278/18310] Built F15150i6.N_T2 (7.5s)
+warning: F15150i6/N_T2.lean:37:60: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: F15150i6/N_T2.lean:36:4: Unused tactic linter: `change (e : Sym2 (Fin m)) = s(parent v, v)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18280/18310] Built F15150i6.N_P2 (6.7s)
+⚠ [18282/18310] Built F15150i6.N_C3 (7.3s)
+warning: F15150i6/N_C3.lean:16:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: F15150i6/N_C3.lean:17:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: F15150i6/N_C3.lean:51:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [18284/18310] Built F15150i6.N_A4 (5.5s)
+⚠ [18286/18310] Built F15150i6.N_C4a (8.2s)
+warning: F15150i6/N_C4a.lean:14:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: F15150i6/N_C4a.lean:19:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: F15150i6/N_C4a.lean:45:69: This simp argument is unused:
+  hne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q, ha, hb, hne.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18288/18310] Built F15150i6.N_G3 (6.4s)
+warning: F15150i6/N_G3.lean:31:19: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [incidenceGraph, ha, hb] at h
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [18290/18310] Built F15150i6.N_C2 (3.6s)
+warning: F15150i6/N_C2.lean:16:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [18292/18310] Built F15150i6.N_G4 (3.6s)
+✔ [18294/18310] Built F15150i6.N_P3 (4.1s)
+⚠ [18296/18310] Built F15150i6.N_C5 (3.5s)
+warning: F15150i6/N_C5.lean:23:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [18298/18310] Built F15150i6.N_G5 (3.5s)
+✔ [18300/18310] Built F15150i6.N_S1 (3.3s)
+✔ [18302/18310] Built F15150i6.N_G6 (2.4s)
+✔ [18304/18310] Built F15150i6.Final (2.2s)
+✔ [18306/18310] Built F15150i6 (2.2s)
+⚠ [18308/18310] Built Solution (2.2s)
+warning: Solution.lean:10:22: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Solution.lean:10:18: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Solution.lean:10:22: Unused tactic linter: `assumption` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Build completed successfully (18310 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, F15150i6.op_R1, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 18725 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: accepted 18724 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: accepted 18724 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+WARNING: Sandbox disabled, this run is not trustworthy.
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)

@@ -1,0 +1,108 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4
+version: "v0.4"
+
+project:
+  name: "Refutation of the proposed square-colouring bound for graphs excluding a balanced complete bipartite minor"
+  description: >-
+    This Lean 4 development refutes the proposed upper bound (1 + epsilon) t^(2/3) Delta on
+    the chromatic number of the square of a K_{t,t}-minor-free graph of maximum degree Delta.
+    With epsilon fixed at 1/10, for every threshold t_0 one can choose t >= t_0 such that
+    for every degree threshold Delta_0 there is a finite simple K_{t,t}-minor-free graph of
+    maximum degree Delta >= Delta_0 whose square needs strictly more colours than that bound.
+  authors:
+    - "Ho Kim"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Ho Kim"
+
+classification:
+  arxiv: ['math.CO']
+  msc2020: ['05C15', '05C83']
+
+sources:
+  - title: "Refutation of the proposed square-colouring bound for graphs excluding a balanced complete bipartite minor"
+    authors:
+      - "Ho Kim"
+    contributors:
+      - name: "gpt-6.2-sol (OpenAI language model family)"
+        role: "generated and reviewed the natural-language proof and designed the Lean decomposition"
+      - name: "gpt-6.1-terra (OpenAI language model agent)"
+        role: "passed all 26 Lean proof nodes"
+    type: "original-proof"
+    location: "the natural-language counterexample proof and its Lean development"
+    relationship: other
+    license: "Apache-2.0"
+    author_endorsement: "n/a"
+    note: >-
+      LLM agents generated the natural-language proof and the Lean development. During
+      initial screening, a limited web, arXiv and GitHub search found no earlier proof.
+  - title: "A proof of Wegner's conjecture for sufficiently large maximum degree"
+    authors:
+      - "Yuxuan Lu"
+      - "Guanghui Wang"
+    id: "https://arxiv.org/abs/2612.15150"
+    type: "paper"
+    location: "the conjecture on the leading constant for K_{t,t}-minor-free graphs in Beyond Wegner's conjecture"
+    relationship: other
+    note: >-
+      The preprint, posted 2026-12-09, poses the balanced complete bipartite minor conjecture
+      and gives the construction used here. The refutation uses a sharper exclusion bound
+      for the line graph of a complete graph.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    DISPROVED. F15150i6.op_R1 proves the negation of the full proposed asymptotic bound.
+    The solution uses F15150i6.aux_op_R1. The 26-node, 1,499-line Lean development passed
+    the assemble check (OK, 38 declarations). The proof uses only the standard Lean axioms
+    propext, Classical.choice and Quot.sound.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["gpt-6.2-sol", "gpt-6.1-terra"]
+      framework: "LLM proof, review, design and Lean formalization pipeline orchestrated by Claude Code"
+      tool_setup: >-
+        The gpt-6.2-sol model family handled the natural-language proof, reviews and Lean
+        proof design. The gpt-6.1-terra model passed all 26 Lean nodes.
+  notes: >-
+    LLM agents generated the proof text and the Lean development. The proof and Lean
+    development have had no human review.
+
+fidelity:
+  divergences: >-
+    The Lean definition squareBound encodes the proposed upper bound. Lean quantifies over
+    natural numbers for the integer thresholds and t, preserving the asymptotic quantifiers
+    because the thresholds can be raised to positive integers. The final theorem proves
+    the negation of squareBound. The probe gate passed and the probe verdict was DEFECT,
+    with one defect witness and one untested category. The fidelity verdict was UNFAITHFUL
+    with high confidence. Both checks treated the original claim as a statement to prove
+    and flagged the opposite direction of the theorem. The reversal is intentional. The
+    natural-language proof concludes DISPROVED and the Lean theorem formalizes its refutation.
+
+review:
+  status: >-
+    Agent-reviewed natural-language proof. No human review of the proof or Lean development.
+  reviewers:
+    - "LLM referee agent 1 (gpt-6.2-sol family), natural-language proof only"
+    - "LLM referee agent 2 (gpt-6.2-sol family), natural-language proof only"
+  notes: >-
+    Both agent reviews returned ACCEPT and the claim audit passed. Comparator returned OK
+    under Lean 4.36.0 using lake comparator --paranoid --inadvisably-no-sandbox, with sandboxing
+    disabled.
+
+alignment:
+  namespace: "F15150i6"
+  statements:
+    - source: "A proof of Wegner's conjecture for sufficiently large maximum degree, arXiv:2612.15150"
+      lean: "F15150i6.op_R1"
+      module: "Solution"
+      status: "adapted"
+      note: "Refutes the conjecture on the leading constant for K_{t,t}-minor-free graphs."
+
+acknowledgements: "Mathlib and the authors of the source paper for the conjecture and graph construction."
